@@ -1,0 +1,534 @@
+#separator:tab
+#html:true
+#notetype column:1
+#tags column:4
+Basique	一	ひと-、ひと.つ<br>イチ、イツ<hr>one, one radical (no.1)	Source::MinnaNoNihongo Book::1 Lesson::1
+Basique	二	ふた、ふた.つ、ふたたび<br>ニ、ジ<hr>two, two radical (no. 7)	Source::MinnaNoNihongo Book::1 Lesson::1
+Basique	三	み、み.つ、みっ.つ<br>サン、ゾウ<hr>three	Source::MinnaNoNihongo Book::1 Lesson::1
+Basique	四	よ、よ.つ、よっ.つ、よん<br>シ<hr>four	Source::MinnaNoNihongo Book::1 Lesson::1
+Basique	五	いつ、いつ.つ<br>ゴ<hr>five	Source::MinnaNoNihongo Book::1 Lesson::1
+Basique	六	む、む.つ、むっ.つ、むい<br>ロク、リク<hr>six	Source::MinnaNoNihongo Book::1 Lesson::1
+Basique	七	なな、なな.つ、なの<br>シチ<hr>seven	Source::MinnaNoNihongo Book::1 Lesson::1
+Basique	八	や、や.つ、やっ.つ、よう<br>ハチ、ハツ<hr>eight, eight radical (no. 12)	Source::MinnaNoNihongo Book::1 Lesson::1
+Basique	九	ここの、ここの.つ<br>キュウ、ク<hr>nine	Source::MinnaNoNihongo Book::1 Lesson::1
+Basique	十	とお、と、そ<br>ジュウ、ジッ、ジュッ<hr>ten	Source::MinnaNoNihongo Book::1 Lesson::1
+Basique	人	ひと、-り、-と<br>ジン、ニン<hr>person	Source::MinnaNoNihongo Book::1 Lesson::1 Lesson::2
+Basique	名	な、-な<br>メイ、ミョウ<hr>name, noted, distinguished, reputation	Source::MinnaNoNihongo Book::1 Lesson::1 Lesson::2
+Basique	方	かた、-かた、-がた<br>ホウ<hr>direction, person, alternative	Source::MinnaNoNihongo Book::1 Lesson::1 Lesson::2
+Basique	本	もと<br>ホン<hr>book, present, main, origin, true, real, counter for long cylindrical things	Source::MinnaNoNihongo Book::1 Lesson::1 Lesson::2
+Basique	日	ひ、-び、-か<br>ニチ、ジツ<hr>day, sun, Japan, counter for days	Source::MinnaNoNihongo Book::1 Lesson::1 Lesson::2
+Basique	何	なに、なん、なに-、なん-<br>カ<hr>what	Source::MinnaNoNihongo Book::1 Lesson::1 Lesson::2
+Basique	大	おお-、おお.きい、-おお.いに<br>ダイ、タイ<hr>large, big	Source::MinnaNoNihongo Book::1 Lesson::1 Lesson::2
+Basique	学	まな.ぶ<br>ガク<hr>study, learning, science	Source::MinnaNoNihongo Book::1 Lesson::1 Lesson::2
+Basique	社	やしろ<br>シャ<hr>company, firm, office, association, shrine	Source::MinnaNoNihongo Book::1 Lesson::1 Lesson::2
+Basique	員	イン<hr>employee, member, number, the one in charge	Source::MinnaNoNihongo Book::1 Lesson::1 Lesson::2
+Basique	会	あ.う、あ.わせる、あつ.まる<br>カイ、エ<hr>meeting, meet, party, association, interview, join	Source::MinnaNoNihongo Book::1 Lesson::1 Lesson::2
+Basique	先	さき、ま.ず<br>セン<hr>before, ahead, previous, future, precedence	Source::MinnaNoNihongo Book::1 Lesson::1 Lesson::2
+Basique	生	い.きる、い.かす、い.ける、う.まれる、うま.れる、う.まれ、うまれ、う.む、お.う、は.える、は.やす、き、なま、なま-、な.る、な.す、む.す、-う<br>セイ、ショウ<hr>life, genuine, birth	Source::MinnaNoNihongo Book::1 Lesson::1 Lesson::2
+Basique	行	い.く、ゆ.く、-ゆ.き、-ゆき、-い.き、-いき、おこな.う、おこ.なう<br>コウ、ギョウ、アン<hr>going, journey, carry out, conduct, act, line, row, bank	Source::MinnaNoNihongo Book::1 Lesson::1 Lesson::2
+Basique	来	く.る、きた.る、きた.す、き.たす、き.たる、き、こ<br>ライ、タイ<hr>come, due, next, cause, become	Source::MinnaNoNihongo Book::1 Lesson::1 Lesson::2
+Basique	車	くるま<br>シャ<hr>car	Source::MinnaNoNihongo Book::1 Lesson::1 Lesson::2
+Basique	百	もも<br>ヒャク、ビャク<hr>hundred	Source::MinnaNoNihongo Book::1 Lesson::3 Lesson::4
+Basique	千	ち<br>セン<hr>thousand	Source::MinnaNoNihongo Book::1 Lesson::3 Lesson::4
+Basique	万	よろず<br>マン、バン<hr>ten thousand, 10,000	Source::MinnaNoNihongo Book::1 Lesson::3 Lesson::4
+Basique	円	まる.い、まる、まど、まど.か、まろ.やか<br>エン<hr>circle, yen, round	Source::MinnaNoNihongo Book::1 Lesson::3 Lesson::4
+Basique	毎	ごと、-ごと.に<br>マイ<hr>every	Source::MinnaNoNihongo Book::1 Lesson::3 Lesson::4
+Basique	時	とき、-どき<br>ジ<hr>time, hour	Source::MinnaNoNihongo Book::1 Lesson::3 Lesson::4
+Basique	分	わ.ける、わ.け、わ.かれる、わ.かる、わ.かつ<br>ブン、フン、ブ<hr>part, minute of time, segment, share, degree, one's lot, duty, understand, know, rate, 1%, chances, shaku/100	Source::MinnaNoNihongo Book::1 Lesson::3 Lesson::4
+Basique	半	なか.ば<br>ハン<hr>half, middle, odd number, semi-, part-	Source::MinnaNoNihongo Book::1 Lesson::3 Lesson::4
+Basique	国	くに<br>コク<hr>country	Source::MinnaNoNihongo Book::1 Lesson::3 Lesson::4
+Basique	月	つき<br>ゲツ、ガツ<hr>month, moon	Source::MinnaNoNihongo Book::1 Lesson::3 Lesson::4
+Basique	火	ひ、-び、ほ-<br>カ<hr>fire	Source::MinnaNoNihongo Book::1 Lesson::3 Lesson::4
+Basique	水	みず、みず-<br>スイ<hr>water	Source::MinnaNoNihongo Book::1 Lesson::3 Lesson::4
+Basique	木	き、こ-<br>ボク、モク<hr>tree, wood	Source::MinnaNoNihongo Book::1 Lesson::3 Lesson::4
+Basique	金	かね、かな-、-がね<br>キン、コン、ゴン<hr>gold	Source::MinnaNoNihongo Book::1 Lesson::3 Lesson::4
+Basique	土	つち<br>ド、ト<hr>soil, earth, ground, Turkey	Source::MinnaNoNihongo Book::1 Lesson::3 Lesson::4
+Basique	書	か.く、-が.き、-がき<br>ショ<hr>write	Source::MinnaNoNihongo Book::1 Lesson::3 Lesson::4
+Basique	友	とも<br>ユウ<hr>friend	Source::MinnaNoNihongo Book::1 Lesson::5 Lesson::6
+Basique	年	とし<br>ネン<hr>year, counter for years	Source::MinnaNoNihongo Book::1 Lesson::5 Lesson::6
+Basique	今	いま<br>コン、キン<hr>now	Source::MinnaNoNihongo Book::1 Lesson::5 Lesson::6
+Basique	週	シュウ<hr>week	Source::MinnaNoNihongo Book::1 Lesson::5 Lesson::6
+Basique	休	やす.む、やす.まる、やす.める<br>キュウ<hr>rest, day off, retire, sleep	Source::MinnaNoNihongo Book::1 Lesson::5 Lesson::6
+Basique	前	まえ、-まえ<br>ゼン<hr>in front, before	Source::MinnaNoNihongo Book::1 Lesson::5 Lesson::6
+Basique	午	うま<br>ゴ<hr>noon, sign of the horse, 11AM-1PM, seventh sign of Chinese zodiac	Source::MinnaNoNihongo Book::1 Lesson::5 Lesson::6
+Basique	後	のち、うし.ろ、うしろ、あと、おく.れる<br>ゴ、コウ<hr>behind, back, later	Source::MinnaNoNihongo Book::1 Lesson::5 Lesson::6
+Basique	校	コウ、キョウ<hr>exam, school, printing, proof, correction	Source::MinnaNoNihongo Book::1 Lesson::5 Lesson::6
+Basique	帰	かえ.る、かえ.す、おく.る、とつ.ぐ<br>キ<hr>homecoming, arrive at, lead to, result in	Source::MinnaNoNihongo Book::1 Lesson::5 Lesson::6
+Basique	見	み.る、み.える、み.せる<br>ケン<hr>see, hopes, chances, idea, opinion, look at, visible	Source::MinnaNoNihongo Book::1 Lesson::5 Lesson::6
+Basique	聞	き.く、き.こえる<br>ブン、モン<hr>hear, ask, listen	Source::MinnaNoNihongo Book::1 Lesson::5 Lesson::6
+Basique	読	よ.む、-よ.み<br>ドク、トク、トウ<hr>read	Source::MinnaNoNihongo Book::1 Lesson::5 Lesson::6
+Basique	食	く.う、く.らう、た.べる、は.む<br>ショク、ジキ<hr>eat, food	Source::MinnaNoNihongo Book::1 Lesson::5 Lesson::6
+Basique	飲	の.む、-の.み<br>イン、オン<hr>drink, smoke, take	Source::MinnaNoNihongo Book::1 Lesson::5 Lesson::6
+Basique	買	か.う<br>バイ<hr>buy	Source::MinnaNoNihongo Book::1 Lesson::5 Lesson::6
+Basique	母	はは、も<br>ボ<hr>mother	Source::MinnaNoNihongo Book::1 Lesson::7 Lesson::8
+Basique	父	ちち<br>フ<hr>father	Source::MinnaNoNihongo Book::1 Lesson::7 Lesson::8
+Basique	物	もの、もの-<br>ブツ、モツ<hr>thing, object, matter	Source::MinnaNoNihongo Book::1 Lesson::7 Lesson::8
+Basique	朝	あさ<br>チョウ<hr>morning, dynasty, regime, epoch, period, (North) Korea	Source::MinnaNoNihongo Book::1 Lesson::7 Lesson::8
+Basique	昼	ひる<br>チュウ<hr>daytime, noon	Source::MinnaNoNihongo Book::1 Lesson::7 Lesson::8
+Basique	夜	よ、よる<br>ヤ<hr>night, evening	Source::MinnaNoNihongo Book::1 Lesson::7 Lesson::8
+Basique	晩	バン<hr>nightfall, night	Source::MinnaNoNihongo Book::1 Lesson::7 Lesson::8
+Basique	町	まち<br>チョウ<hr>town, village, block, street	Source::MinnaNoNihongo Book::1 Lesson::7 Lesson::8
+Basique	山	やま<br>サン、セン<hr>mountain	Source::MinnaNoNihongo Book::1 Lesson::7 Lesson::8
+Basique	白	しろ、しら-、しろ.い<br>ハク、ビャク<hr>white	Source::MinnaNoNihongo Book::1 Lesson::7 Lesson::8
+Basique	赤	あか、あか-、あか.い、あか.らむ、あか.らめる<br>セキ、シャク<hr>red	Source::MinnaNoNihongo Book::1 Lesson::7 Lesson::8
+Basique	青	あお、あお-、あお.い<br>セイ、ショウ<hr>blue, green	Source::MinnaNoNihongo Book::1 Lesson::7 Lesson::8
+Basique	黒	くろ、くろ.ずむ、くろ.い<br>コク<hr>black	Source::MinnaNoNihongo Book::1 Lesson::7 Lesson::8
+Basique	安	やす.い、やす.まる、やす、やす.らか<br>アン<hr>relax, cheap, low, quiet, rested, contented, peaceful	Source::MinnaNoNihongo Book::1 Lesson::7 Lesson::8
+Basique	高	たか.い、たか、-だか、たか.まる、たか.める<br>コウ<hr>tall, high, expensive	Source::MinnaNoNihongo Book::1 Lesson::7 Lesson::8
+Basique	小	ちい.さい、こ-、お-、さ-<br>ショウ<hr>little, small	Source::MinnaNoNihongo Book::1 Lesson::7 Lesson::8
+Basique	男	おとこ、お<br>ダン、ナン<hr>male	Source::MinnaNoNihongo Book::1 Lesson::9 Lesson::10
+Basique	女	おんな、め<br>ジョ、ニョ、ニョウ<hr>woman, female	Source::MinnaNoNihongo Book::1 Lesson::9 Lesson::10
+Basique	上	うえ、-うえ、うわ-、かみ、あ.げる、-あ.げる、あ.がる、-あ.がる、あ.がり、-あ.がり、のぼ.る、のぼ.り、のぼ.せる、のぼ.す、たてまつ.る<br>ジョウ、ショウ、シャン<hr>above, up	Source::MinnaNoNihongo Book::1 Lesson::9 Lesson::10
+Basique	下	した、しも、もと、さ.げる、さ.がる、くだ.る、くだ.り、くだ.す、-くだ.す、くだ.さる、お.ろす、お.りる<br>カ、ゲ<hr>below, down, descend, give, low, inferior	Source::MinnaNoNihongo Book::1 Lesson::9 Lesson::10
+Basique	左	ひだり<br>サ、シャ<hr>left	Source::MinnaNoNihongo Book::1 Lesson::9 Lesson::10
+Basique	右	みぎ<br>ウ、ユウ<hr>right	Source::MinnaNoNihongo Book::1 Lesson::9 Lesson::10
+Basique	中	なか、うち、あた.る<br>チュウ<hr>in, inside, middle, mean, center	Source::MinnaNoNihongo Book::1 Lesson::9 Lesson::10
+Basique	門	かど、と<br>モン<hr>gate, counter for cannons	Source::MinnaNoNihongo Book::1 Lesson::9 Lesson::10
+Basique	間	あいだ、ま、あい<br>カン、ケン<hr>interval, space	Source::MinnaNoNihongo Book::1 Lesson::9 Lesson::10
+Basique	近	ちか.い<br>キン、コン<hr>near, early, akin, tantamount	Source::MinnaNoNihongo Book::1 Lesson::9 Lesson::10
+Basique	魚	うお、さかな、-ざかな<br>ギョ<hr>fish	Source::MinnaNoNihongo Book::1 Lesson::9 Lesson::10
+Basique	手	て、て-、-て、た-<br>シュ、ズ<hr>hand	Source::MinnaNoNihongo Book::1 Lesson::9 Lesson::10
+Basique	犬	いぬ、いぬ-<br>ケン<hr>dog	Source::MinnaNoNihongo Book::1 Lesson::9 Lesson::10
+Basique	早	はや.い、はや、はや-、はや.まる、はや.める、さ-<br>ソウ、サッ<hr>early, fast	Source::MinnaNoNihongo Book::1 Lesson::9 Lesson::10
+Basique	計	はか.る、はか.らう<br>ケイ<hr>plot, plan, scheme, measure	Source::MinnaNoNihongo Book::1 Lesson::9 Lesson::10
+Basique	外	そと、ほか、はず.す、はず.れる、と-<br>ガイ、ゲ<hr>outside	Source::MinnaNoNihongo Book::1 Lesson::9 Lesson::10
+Basique	兄	あに<br>ケイ、キョウ<hr>elder brother, big brother	Source::MinnaNoNihongo Book::1 Lesson::11 Lesson::12
+Basique	弟	おとうと<br>テイ、ダイ、デ<hr>younger brother, faithful service to elders	Source::MinnaNoNihongo Book::1 Lesson::11 Lesson::12
+Basique	姉	あね、はは<br>シ<hr>elder sister	Source::MinnaNoNihongo Book::1 Lesson::11 Lesson::12
+Basique	妹	いもうと<br>マイ<hr>younger sister	Source::MinnaNoNihongo Book::1 Lesson::11 Lesson::12
+Basique	家	いえ、や、うち<br>カ、ケ<hr>house, home, family, professional, expert, performer	Source::MinnaNoNihongo Book::1 Lesson::11 Lesson::12
+Basique	族	ゾク<hr>tribe, family	Source::MinnaNoNihongo Book::1 Lesson::11 Lesson::12
+Basique	春	はる<br>シュン<hr>springtime, spring (season)	Source::MinnaNoNihongo Book::1 Lesson::11 Lesson::12
+Basique	夏	なつ<br>カ、ガ、ゲ<hr>summer	Source::MinnaNoNihongo Book::1 Lesson::11 Lesson::12
+Basique	秋	あき、とき<br>シュウ<hr>autumn	Source::MinnaNoNihongo Book::1 Lesson::11 Lesson::12
+Basique	冬	ふゆ<br>トウ<hr>winter	Source::MinnaNoNihongo Book::1 Lesson::11 Lesson::12
+Basique	気	いき、き<br>キ、ケ<hr>spirit, mind, air, atmosphere, mood	Source::MinnaNoNihongo Book::1 Lesson::11 Lesson::12
+Basique	天	あまつ、あめ、あま-<br>テン<hr>heavens, sky, imperial	Source::MinnaNoNihongo Book::1 Lesson::11 Lesson::12
+Basique	多	おお.い、まさ.に、まさ.る<br>タ<hr>many, frequent, much	Source::MinnaNoNihongo Book::1 Lesson::11 Lesson::12
+Basique	少	すく.ない、すこ.し<br>ショウ<hr>few, little	Source::MinnaNoNihongo Book::1 Lesson::11 Lesson::12
+Basique	元	もと<br>ゲン、ガン<hr>beginning, former time, origin	Source::MinnaNoNihongo Book::1 Lesson::11 Lesson::12
+Basique	歩	ある.く、あゆ.む<br>ホ、ブ、フ<hr>walk, counter for steps	Source::MinnaNoNihongo Book::1 Lesson::11 Lesson::12
+Basique	入	い.る、-い.る、-い.り、い.れる、-い.れ、はい.る<br>ニュウ、ジュ<hr>enter, insert	Source::MinnaNoNihongo Book::1 Lesson::13 Lesson::14
+Basique	出	で.る、-で、だ.す、-だ.す、い.でる、い.だす<br>シュツ、スイ<hr>exit, leave, go out, come out, put out, protrude	Source::MinnaNoNihongo Book::1 Lesson::13 Lesson::14
+Basique	広	ひろ.い、ひろ.まる、ひろ.める、ひろ.がる、ひろ.げる<br>コウ<hr>wide, broad, spacious	Source::MinnaNoNihongo Book::1 Lesson::13 Lesson::14
+Basique	止	と.まる、-ど.まり、と.める、-と.める、-ど.め、とど.める、とど.め、とど.まる、や.める、や.む、-や.む、よ.す、-さ.す、-さ.し<br>シ<hr>stop, halt	Source::MinnaNoNihongo Book::1 Lesson::13 Lesson::14
+Basique	雨	あめ、あま-、-さめ<br>ウ<hr>rain	Source::MinnaNoNihongo Book::1 Lesson::13 Lesson::14
+Basique	開	ひら.く、ひら.き、-びら.き、ひら.ける、あ.く、あ.ける<br>カイ<hr>open, unfold, unseal	Source::MinnaNoNihongo Book::1 Lesson::13 Lesson::14
+Basique	海	うみ<br>カイ<hr>sea, ocean	Source::MinnaNoNihongo Book::1 Lesson::13 Lesson::14
+Basique	川	かわ<br>セン<hr>stream, river, river or three-stroke river radical (no. 47)	Source::MinnaNoNihongo Book::1 Lesson::13 Lesson::14
+Basique	世	よ<br>セイ、セ、ソウ<hr>generation, world, society, public	Source::MinnaNoNihongo Book::1 Lesson::13 Lesson::14
+Basique	界	カイ<hr>world, boundary	Source::MinnaNoNihongo Book::1 Lesson::13 Lesson::14
+Basique	画	えが.く、かく.する、かぎ.る、はかりごと、はか.る<br>ガ、カク、エ、カイ<hr>brush-stroke, picture	Source::MinnaNoNihongo Book::1 Lesson::13 Lesson::14
+Basique	映	うつ.る、うつ.す、は.える、-ば.え<br>エイ<hr>reflect, reflection, projection	Source::MinnaNoNihongo Book::1 Lesson::13 Lesson::14
+Basique	花	はな<br>カ、ケ<hr>flower	Source::MinnaNoNihongo Book::1 Lesson::13 Lesson::14
+Basique	茶	チャ、サ<hr>tea	Source::MinnaNoNihongo Book::1 Lesson::13 Lesson::14
+Basique	語	かた.る、かた.らう<br>ゴ<hr>word, speech, language	Source::MinnaNoNihongo Book::1 Lesson::13 Lesson::14
+Basique	英	はなぶさ<br>エイ<hr>England, English, hero, outstanding, calyx	Source::MinnaNoNihongo Book::1 Lesson::13 Lesson::14
+Basique	体	からだ、かたち<br>タイ、テイ<hr>body, substance, object, reality, counter for images	Source::MinnaNoNihongo Book::1 Lesson::15 Lesson::16
+Basique	足	あし、た.りる、た.る、た.す<br>ソク<hr>leg, foot, be sufficient, counter for pairs of footwear	Source::MinnaNoNihongo Book::1 Lesson::15 Lesson::16
+Basique	口	くち<br>コウ、ク<hr>mouth	Source::MinnaNoNihongo Book::1 Lesson::15 Lesson::16
+Basique	顔	かお<br>ガン<hr>face, expression	Source::MinnaNoNihongo Book::1 Lesson::15 Lesson::16
+Basique	耳	みみ<br>ジ<hr>ear	Source::MinnaNoNihongo Book::1 Lesson::15 Lesson::16
+Basique	目	め、-め、ま-<br>モク、ボク<hr>eye, class, look, insight, experience, care, favor	Source::MinnaNoNihongo Book::1 Lesson::15 Lesson::16
+Basique	立	た.つ、-た.つ、た.ち-、た.てる、-た.てる、た.て-、たて-、-た.て、-だ.て、-だ.てる<br>リツ、リュウ、リットル<hr>stand up, rise, set up, erect	Source::MinnaNoNihongo Book::1 Lesson::15 Lesson::16
+Basique	知	し.る、し.らせる<br>チ<hr>know, wisdom	Source::MinnaNoNihongo Book::1 Lesson::15 Lesson::16
+Basique	住	す.む、す.まう、-ず.まい<br>ジュウ、ヂュウ、チュウ<hr>dwell, reside, live, inhabit	Source::MinnaNoNihongo Book::1 Lesson::15 Lesson::16
+Basique	思	おも.う、おもえら.く、おぼ.す<br>シ<hr>think	Source::MinnaNoNihongo Book::1 Lesson::15 Lesson::16
+Basique	使	つか.う、つか.い、-つか.い、-づか.い<br>シ<hr>use, send on a mission, order, messenger, envoy, ambassador, cause	Source::MinnaNoNihongo Book::1 Lesson::15 Lesson::16
+Basique	作	つく.る、つく.り、-づく.り<br>サク、サ<hr>make, production, prepare, build	Source::MinnaNoNihongo Book::1 Lesson::15 Lesson::16
+Basique	品	しな<br>ヒン、ホン<hr>goods, refinement, dignity, article, counter for meal courses	Source::MinnaNoNihongo Book::1 Lesson::15 Lesson::16
+Basique	長	なが.い、おさ<br>チョウ<hr>long, leader, superior, senior	Source::MinnaNoNihongo Book::1 Lesson::15 Lesson::16
+Basique	明	あ.かり、あか.るい、あか.るむ、あか.らむ、あき.らか、あ.ける、-あ.け、あ.く、あ.くる、あ.かす<br>メイ、ミョウ、ミン<hr>bright, light	Source::MinnaNoNihongo Book::1 Lesson::15 Lesson::16
+Basique	肉	しし<br>ニク<hr>meat	Source::MinnaNoNihongo Book::1 Lesson::15 Lesson::16
+Basique	問	と.う、と.い、とん<br>モン<hr>question, ask, problem	Source::MinnaNoNihongo Book::1 Lesson::17 Lesson::18
+Basique	答	こた.える、こた.え<br>トウ<hr>solution, answer	Source::MinnaNoNihongo Book::1 Lesson::17 Lesson::18
+Basique	心	こころ、-ごころ<br>シン<hr>heart, mind, spirit, heart radical (no. 61)	Source::MinnaNoNihongo Book::1 Lesson::17 Lesson::18
+Basique	配	くば.る<br>ハイ<hr>distribute, spouse, exile, rationing	Source::MinnaNoNihongo Book::1 Lesson::17 Lesson::18
+Basique	子	こ、-こ、ね<br>シ、ス、ツ<hr>child, sign of the rat, 11PM-1AM, first sign of Chinese zodiac	Source::MinnaNoNihongo Book::1 Lesson::17 Lesson::18
+Basique	売	う.る、う.れる<br>バイ<hr>sell	Source::MinnaNoNihongo Book::1 Lesson::17 Lesson::18
+Basique	場	ば<br>ジョウ、チョウ<hr>location, place	Source::MinnaNoNihongo Book::1 Lesson::17 Lesson::18
+Basique	字	あざ、あざな、-な<br>ジ<hr>character, letter, word, section of village	Source::MinnaNoNihongo Book::1 Lesson::17 Lesson::18
+Basique	漢	カン<hr>Sino-, China	Source::MinnaNoNihongo Book::1 Lesson::17 Lesson::18
+Basique	料	リョウ<hr>fee, materials	Source::MinnaNoNihongo Book::1 Lesson::17 Lesson::18
+Basique	理	ことわり<br>リ<hr>logic, arrangement, reason, justice, truth	Source::MinnaNoNihongo Book::1 Lesson::17 Lesson::18
+Basique	主	ぬし、おも、あるじ<br>シュ、ス、シュウ<hr>lord, chief, master, main thing, principal	Source::MinnaNoNihongo Book::1 Lesson::17 Lesson::18
+Basique	着	き.る、き.せる、つ.く、つ.ける<br>チャク、ジャク<hr>don, arrive, wear, counter for suits of clothing	Source::MinnaNoNihongo Book::1 Lesson::17 Lesson::18
+Basique	新	あたら.しい、あら.た、あら-、にい-<br>シン<hr>new	Source::MinnaNoNihongo Book::1 Lesson::17 Lesson::18
+Basique	古	ふる.い、ふる-、-ふる.す<br>コ<hr>old	Source::MinnaNoNihongo Book::1 Lesson::17 Lesson::18
+Basique	持	も.つ、-も.ち、も.てる<br>ジ<hr>hold, have	Source::MinnaNoNihongo Book::1 Lesson::17 Lesson::18
+Basique	電	デン<hr>electricity	Source::MinnaNoNihongo Book::1 Lesson::19 Lesson::20
+Basique	話	はな.す、はなし<br>ワ<hr>tale, talk	Source::MinnaNoNihongo Book::1 Lesson::19 Lesson::20
+Basique	音	おと、ね<br>オン、イン、-ノン<hr>sound, noise	Source::MinnaNoNihongo Book::1 Lesson::19 Lesson::20
+Basique	楽	たの.しい、たの.しむ、この.む<br>ガク、ラク、ゴウ<hr>music, comfort, ease	Source::MinnaNoNihongo Book::1 Lesson::19 Lesson::20
+Basique	歌	うた、うた.う<br>カ<hr>song, sing	Source::MinnaNoNihongo Book::1 Lesson::19 Lesson::20
+Basique	度	たび、-た.い<br>ド、ト、タク<hr>degrees, occurrence, time, counter for occurrences, consider, attitude	Source::MinnaNoNihongo Book::1 Lesson::19 Lesson::20
+Basique	教	おし.える、おそ.わる<br>キョウ<hr>teach, faith, doctrine	Source::MinnaNoNihongo Book::1 Lesson::19 Lesson::20
+Basique	習	なら.う、なら.い<br>シュウ、ジュ<hr>learn	Source::MinnaNoNihongo Book::1 Lesson::19 Lesson::20
+Basique	貸	か.す、か.し-、かし-<br>タイ<hr>lend	Source::MinnaNoNihongo Book::1 Lesson::19 Lesson::20
+Basique	借	か.りる<br>シャク<hr>borrow, rent	Source::MinnaNoNihongo Book::1 Lesson::19 Lesson::20
+Basique	送	おく.る<br>ソウ<hr>escort, send	Source::MinnaNoNihongo Book::1 Lesson::19 Lesson::20
+Basique	強	つよ.い、つよ.まる、つよ.める、し.いる、こわ.い<br>キョウ、ゴウ<hr>strong	Source::MinnaNoNihongo Book::1 Lesson::19 Lesson::20
+Basique	勉	つと.める<br>ベン<hr>exertion, endeavour, encourage, strive, make effort, diligent	Source::MinnaNoNihongo Book::1 Lesson::19 Lesson::20
+Basique	旅	たび<br>リョ<hr>trip, travel	Source::MinnaNoNihongo Book::1 Lesson::19 Lesson::20
+Basique	室	むろ<br>シツ<hr>room, apartment, chamber, greenhouse, cellar	Source::MinnaNoNihongo Book::1 Lesson::19 Lesson::20
+Basique	登	のぼ.る、あ.がる<br>トウ、ト、ドウ、ショウ、チョウ<hr>ascend, climb up	Source::MinnaNoNihongo Book::1 Lesson::19 Lesson::20
+Basique	不	フ、ブ<hr>negative, non-, bad, ugly, clumsy	Source::MinnaNoNihongo Book::1 Lesson::21 Lesson::22
+Basique	始	はじ.める、-はじ.める、はじ.まる<br>シ<hr>commence, begin	Source::MinnaNoNihongo Book::1 Lesson::21 Lesson::22
+Basique	言	い.う、こと<br>ゲン、ゴン<hr>say, word	Source::MinnaNoNihongo Book::1 Lesson::21 Lesson::22
+Basique	意	イ<hr>idea, mind, heart, taste, thought, desire, care, liking	Source::MinnaNoNihongo Book::1 Lesson::21 Lesson::22
+Basique	事	こと、つか.う、つか.える<br>ジ、ズ<hr>matter, thing, fact, business, reason, possibly	Source::MinnaNoNihongo Book::1 Lesson::21 Lesson::22
+Basique	仕	つか.える<br>シ、ジ<hr>attend, doing, official, serve	Source::MinnaNoNihongo Book::1 Lesson::21 Lesson::22
+Basique	病	や.む、-や.み、やまい<br>ビョウ、ヘイ<hr>ill, sick	Source::MinnaNoNihongo Book::1 Lesson::21 Lesson::22
+Basique	院	イン<hr>Inst., institution, temple, mansion, school	Source::MinnaNoNihongo Book::1 Lesson::21 Lesson::22
+Basique	医	い.やす、い.する、くすし<br>イ<hr>doctor, medicine	Source::MinnaNoNihongo Book::1 Lesson::21 Lesson::22
+Basique	者	もの<br>シャ<hr>someone, person	Source::MinnaNoNihongo Book::1 Lesson::21 Lesson::22
+Basique	堂	ドウ<hr>public chamber, hall	Source::MinnaNoNihongo Book::1 Lesson::21 Lesson::22
+Basique	屋	や<br>オク<hr>roof, house, shop, dealer, seller	Source::MinnaNoNihongo Book::1 Lesson::21 Lesson::22
+Basique	用	もち.いる<br>ヨウ<hr>utilize, business, service, use, employ	Source::MinnaNoNihongo Book::1 Lesson::21 Lesson::22
+Basique	有	あ.る<br>ユウ、ウ<hr>possess, have, exist, happen, occur, approx	Source::MinnaNoNihongo Book::1 Lesson::21 Lesson::22
+Basique	店	みせ、たな<br>テン<hr>store, shop	Source::MinnaNoNihongo Book::1 Lesson::21 Lesson::22
+Basique	民	たみ<br>ミン<hr>people, nation, subjects	Source::MinnaNoNihongo Book::1 Lesson::21 Lesson::22
+Basique	正	ただ.しい、ただ.す、まさ、まさ.に<br>セイ、ショウ<hr>correct, justice, righteous, 10**40	Source::MinnaNoNihongo Book::1 Lesson::23 Lesson::24
+Basique	銀	しろがね<br>ギン<hr>silver	Source::MinnaNoNihongo Book::1 Lesson::23 Lesson::24
+Basique	図	え、はか.る<br>ズ、ト<hr>map, drawing, plan, extraordinary, audacious	Source::MinnaNoNihongo Book::1 Lesson::23 Lesson::24
+Basique	館	やかた、たて<br>カン<hr>building, mansion, large building, palace	Source::MinnaNoNihongo Book::1 Lesson::23 Lesson::24
+Basique	道	みち、いう<br>ドウ、トウ<hr>road-way, street, district, journey, course, moral, teachings	Source::MinnaNoNihongo Book::1 Lesson::23 Lesson::24
+Basique	自	みずか.ら、おの.ずから、おの.ずと<br>ジ、シ<hr>oneself	Source::MinnaNoNihongo Book::1 Lesson::23 Lesson::24
+Basique	動	うご.く、うご.かす<br>ドウ<hr>move, motion, change, confusion, shift, shake	Source::MinnaNoNihongo Book::1 Lesson::23 Lesson::24
+Basique	建	た.てる、た.て、-だ.て、た.つ<br>ケン、コン<hr>build	Source::MinnaNoNihongo Book::1 Lesson::23 Lesson::24
+Basique	特	トク<hr>special	Source::MinnaNoNihongo Book::1 Lesson::23 Lesson::24
+Basique	終	お.わる、-お.わる、おわ.る、お.える、つい、つい.に<br>シュウ<hr>end, finish	Source::MinnaNoNihongo Book::1 Lesson::23 Lesson::24
+Basique	駅	エキ<hr>station	Source::MinnaNoNihongo Book::1 Lesson::23 Lesson::24
+Basique	写	うつ.す、うつ.る、うつ-、うつ.し<br>シャ、ジャ<hr>copy, be photographed, describe	Source::MinnaNoNihongo Book::1 Lesson::23 Lesson::24
+Basique	真	ま、ま-、まこと<br>シン<hr>true, reality, Buddhist sect	Source::MinnaNoNihongo Book::1 Lesson::23 Lesson::24
+Basique	牛	うし<br>ギュウ<hr>cow	Source::MinnaNoNihongo Book::1 Lesson::23 Lesson::24
+Basique	林	はやし<br>リン<hr>grove, forest	Source::MinnaNoNihongo Book::1 Lesson::23 Lesson::24
+Basique	森	もり<br>シン<hr>forest, woods	Source::MinnaNoNihongo Book::1 Lesson::23 Lesson::24
+Basique	田	た<br>デン<hr>rice field, rice paddy	Source::MinnaNoNihongo Book::1 Lesson::25
+Basique	考	かんが.える、かんが.え<br>コウ<hr>consider, think over	Source::MinnaNoNihongo Book::1 Lesson::25
+Basique	親	おや、おや-、した.しい、した.しむ<br>シン<hr>parent, intimacy, relative, familiarity, dealer (cards)	Source::MinnaNoNihongo Book::1 Lesson::25
+Basique	切	き.る、-き.る、き.り、-き.り、-ぎ.り、き.れる、-き.れる、き.れ、-き.れ、-ぎ.れ<br>セツ、サイ<hr>cut, cutoff, be sharp	Source::MinnaNoNihongo Book::1 Lesson::25
+Basique	試	こころ.みる、ため.す<br>シ<hr>test, try, attempt, experiment, ordeal	Source::MinnaNoNihongo Book::1 Lesson::25
+Basique	験	あかし、しるし、ため.す、ためし<br>ケン、ゲン<hr>verification, effect, testing	Source::MinnaNoNihongo Book::1 Lesson::25
+Basique	部	-べ<br>ブ<hr>section, bureau, dept, class, copy, part, portion, counter for copies of a newspaper or magazine	Source::MinnaNoNihongo Book::1 Lesson::25
+Basique	文	ふみ、あや<br>ブン、モン<hr>sentence, literature, style, art, decoration, figures, plan, literary radical (no. 67)	Source::MinnaNoNihongo Book::1 Lesson::25
+Basique	歳	とし、とせ、よわい<br>サイ、セイ<hr>year-end, age, occasion, opportunity	Source::MinnaNoNihongo Book::1 Lesson::25
+Basique	留	と.める、と.まる、とど.める、とど.まる、るうぶる<br>リュウ、ル<hr>detain, fasten, halt, stop	Source::MinnaNoNihongo Book::1 Lesson::25
+Basique	議	ギ<hr>deliberation, consultation, debate, consideration	Source::MinnaNoNihongo Book::1 Lesson::25
+Basique	散	ち.る、ち.らす、-ち.らす、ち.らかす、ち.らかる、ち.らばる、ばら、ばら.ける<br>サン<hr>scatter, disperse, spend, squander	Source::MinnaNoNihongo Book::1 Lesson::25
+Basique	浴	あ.びる、あ.びせる<br>ヨク<hr>bathe, be favored with, bask in	Source::MinnaNoNihongo Book::1 Lesson::25
+Basique	降	お.りる、お.ろす、ふ.る、ふ.り、くだ.る、くだ.す<br>コウ、ゴ<hr>descend, precipitate, fall, surrender	Source::MinnaNoNihongo Book::1 Lesson::25
+Basique	欲	ほっ.する、ほ.しい<br>ヨク<hr>longing, covetousness, greed, passion, desire, craving	Source::MinnaNoNihongo Book::1 Lesson::25
+Basique	億	オク<hr>hundred million, 10**8	Source::MinnaNoNihongo Book::1 Lesson::25
+Basique	悪	わる.い、わる-、あ.し、にく.い、-にく.い、ああ、いずくに、いずくんぞ、にく.む<br>アク、オ<hr>bad, vice, rascal, false, evil, wrong	Source::MinnaNoNihongo Book::2 Lesson::26
+Basique	急	いそ.ぐ、いそ.ぎ、せ.く<br>キュウ<hr>hurry, emergency, sudden, steep	Source::MinnaNoNihongo Book::2 Lesson::26
+Basique	去	さ.る、-さ.る<br>キョ、コ<hr>gone, past, quit, leave, elapse, eliminate, divorce	Source::MinnaNoNihongo Book::2 Lesson::26
+Basique	紙	かみ<br>シ<hr>paper	Source::MinnaNoNihongo Book::2 Lesson::26
+Basique	県	か.ける<br>ケン<hr>prefecture	Source::MinnaNoNihongo Book::2 Lesson::26
+Basique	都	みやこ<br>ト、ツ<hr>metropolis, capital, all, everything	Source::MinnaNoNihongo Book::2 Lesson::26
+Basique	合	あ.う、-あ.う、あ.い、あい-、-あ.い、-あい、あ.わす、あ.わせる、-あ.わせる<br>ゴウ、ガッ、カッ<hr>fit, suit, join, 0.1	Source::MinnaNoNihongo Book::2 Lesson::26
+Basique	速	はや.い、はや-、はや.める、すみ.やか<br>ソク<hr>quick, fast	Source::MinnaNoNihongo Book::2 Lesson::26
+Basique	直	ただ.ちに、なお.す、-なお.す、なお.る、なお.き、す.ぐ<br>チョク、ジキ、ジカ<hr>straightaway, honesty, frankness, fix, repair	Source::MinnaNoNihongo Book::2 Lesson::26
+Basique	接	つ.ぐ<br>セツ、ショウ<hr>touch, contact, adjoin, piece together	Source::MinnaNoNihongo Book::2 Lesson::26
+Basique	湯	ゆ<br>トウ<hr>hot water, bath, hot spring	Source::MinnaNoNihongo Book::2 Lesson::26
+Basique	探	さぐ.る、さが.す<br>タン<hr>grope, search, look for	Source::MinnaNoNihongo Book::2 Lesson::26
+Basique	平	たい.ら、たい.らげる、ひら<br>ヘイ、ビョウ、ヒョウ<hr>even, flat, peace	Source::MinnaNoNihongo Book::2 Lesson::26
+Basique	寺	てら<br>ジ<hr>Buddhist temple	Source::MinnaNoNihongo Book::2 Lesson::26
+Basique	勝	か.つ、-が.ち、まさ.る、すぐ.れる、かつ<br>ショウ<hr>victory, win, prevail, excel	Source::MinnaNoNihongo Book::2 Lesson::26
+Basique	負	ま.ける、ま.かす、お.う<br>フ<hr>defeat, negative, -, minus, bear, owe, assume a responsibility	Source::MinnaNoNihongo Book::2 Lesson::26
+Basique	願	ねが.う、-ねがい<br>ガン<hr>petition, request, vow, wish, hope	Source::MinnaNoNihongo Book::2 Lesson::26
+Basique	座	すわ.る<br>ザ<hr>squat, seat, cushion, gathering, sit	Source::MinnaNoNihongo Book::2 Lesson::26
+Basique	眠	ねむ.る、ねむ.い<br>ミン<hr>sleep, die, sleepy	Source::MinnaNoNihongo Book::2 Lesson::26
+Basique	狭	せま.い、せば.める、せば.まる、さ<br>キョウ、コウ<hr>cramped, narrow, contract, tight	Source::MinnaNoNihongo Book::2 Lesson::26
+Basique	甘	あま.い、あま.える、あま.やかす、うま.い<br>カン<hr>sweet, coax, pamper, be content, sugary	Source::MinnaNoNihongo Book::2 Lesson::26
+Basique	辛	から.い、つら.い、-づら.い、かのと<br>シン<hr>spicy, bitter, hot, acrid	Source::MinnaNoNihongo Book::2 Lesson::26
+Basique	卵	たまご<br>ラン<hr>egg, ovum, spawn, roe	Source::MinnaNoNihongo Book::2 Lesson::26
+Basique	拾	ひろ.う<br>シュウ、ジュウ<hr>pick up, gather, find, go on foot, ten	Source::MinnaNoNihongo Book::2 Lesson::26
+Basique	業	わざ<br>ギョウ、ゴウ<hr>business, vocation, arts, performance	Source::MinnaNoNihongo Book::2 Lesson::27 Lesson::28
+Basique	鳥	とり<br>チョウ<hr>bird, chicken	Source::MinnaNoNihongo Book::2 Lesson::27 Lesson::28
+Basique	通	とお.る、とお.り、-とお.り、-どお.り、とお.す、とお.し、-どお.し、かよ.う<br>ツウ、ツ<hr>traffic, pass through, avenue, commute, counter for letters, notes, documents, etc.	Source::MinnaNoNihongo Book::2 Lesson::27 Lesson::28
+Basique	味	あじ、あじ.わう<br>ミ<hr>flavor, taste	Source::MinnaNoNihongo Book::2 Lesson::27 Lesson::28
+Basique	運	はこ.ぶ<br>ウン<hr>carry, luck, destiny, fate, lot, transport, progress, advance	Source::MinnaNoNihongo Book::2 Lesson::27 Lesson::28
+Basique	転	ころ.がる、ころ.げる、ころ.がす、ころ.ぶ、まろ.ぶ、うたた、うつ.る、くる.めく<br>テン<hr>revolve, turn around, change	Source::MinnaNoNihongo Book::2 Lesson::27 Lesson::28
+Basique	力	ちから<br>リョク、リキ、リイ<hr>power, strength, strong, strain, bear up, exert	Source::MinnaNoNihongo Book::2 Lesson::27 Lesson::28
+Basique	色	いろ<br>ショク、シキ<hr>color	Source::MinnaNoNihongo Book::2 Lesson::27 Lesson::28
+Basique	具	そな.える、つぶさ.に<br>グ<hr>tool, utensil, means, possess, ingredients, counter for armor, suits, sets of furniture	Source::MinnaNoNihongo Book::2 Lesson::27 Lesson::28
+Basique	取	と.る、と.り、と.り-、とり、-ど.り<br>シュ<hr>take, fetch, take up	Source::MinnaNoNihongo Book::2 Lesson::27 Lesson::28
+Basique	荷	に<br>カ<hr>baggage, shoulder-pole load, bear (a burden), shoulder (a gun), load, cargo, freight	Source::MinnaNoNihongo Book::2 Lesson::27 Lesson::28
+Basique	簡	えら.ぶ、ふだ<br>カン、ケン<hr>simplicity, brevity	Source::MinnaNoNihongo Book::2 Lesson::27 Lesson::28
+Basique	単	ひとえ<br>タン<hr>simple, one, single, merely	Source::MinnaNoNihongo Book::2 Lesson::27 Lesson::28
+Basique	覚	おぼ.える、さ.ます、さ.める、さと.る<br>カク<hr>memorize, learn, remember, awake, sober up	Source::MinnaNoNihongo Book::2 Lesson::27 Lesson::28
+Basique	販	ハン<hr>marketing, sell, trade	Source::MinnaNoNihongo Book::2 Lesson::27 Lesson::28
+Basique	忙	いそが.しい、せわ.しい、おそ.れる、うれえるさま<br>ボウ、モウ<hr>busy, occupied, restless	Source::MinnaNoNihongo Book::2 Lesson::27 Lesson::28
+Basique	給	たま.う、たも.う、-たま.え<br>キュウ<hr>salary, wage, gift, allow, grant, bestow on	Source::MinnaNoNihongo Book::2 Lesson::27 Lesson::28
+Basique	実	み、みの.る、まこと、みの、みち.る<br>ジツ、シツ<hr>reality, truth, seed, fruit, nut	Source::MinnaNoNihongo Book::2 Lesson::27 Lesson::28
+Basique	涼	すず.しい、すず.む、すず.やか、うす.い、ひや.す、まことに<br>リョウ<hr>refreshing, nice and cool	Source::MinnaNoNihongo Book::2 Lesson::27 Lesson::28
+Basique	将	まさ.に、はた、まさ、ひきい.る、もって<br>ショウ、ソウ<hr>leader, commander, general, admiral, or, and again, soon, from now on, just about	Source::MinnaNoNihongo Book::2 Lesson::27 Lesson::28
+Basique	夢	ゆめ、ゆめ.みる、くら.い<br>ム、ボウ<hr>dream, vision, illusion	Source::MinnaNoNihongo Book::2 Lesson::27 Lesson::28
+Basique	疲	つか.れる、-づか.れ、つか.らす<br>ヒ<hr>exhausted, tire, weary	Source::MinnaNoNihongo Book::2 Lesson::27 Lesson::28
+Basique	痛	いた.い、いた.む、いた.ましい、いた.める<br>ツウ<hr>pain, hurt, damage, bruise	Source::MinnaNoNihongo Book::2 Lesson::27 Lesson::28
+Basique	彼	かれ、かの、か.の<br>ヒ<hr>he, that, the	Source::MinnaNoNihongo Book::2 Lesson::27 Lesson::28
+Basique	地	チ、ジ<hr>ground, earth	Source::MinnaNoNihongo Book::2 Lesson::29 Lesson::30
+Basique	走	はし.る<br>ソウ<hr>run	Source::MinnaNoNihongo Book::2 Lesson::29 Lesson::30
+Basique	集	あつ.まる、あつ.める、つど.う<br>シュウ<hr>gather, meet, congregate, swarm, flock	Source::MinnaNoNihongo Book::2 Lesson::29 Lesson::30
+Basique	研	と.ぐ<br>ケン<hr>polish, study of, sharpen	Source::MinnaNoNihongo Book::2 Lesson::29 Lesson::30
+Basique	究	きわ.める<br>キュウ、ク<hr>research, study	Source::MinnaNoNihongo Book::2 Lesson::29 Lesson::30
+Basique	曜	ヨウ<hr>weekday	Source::MinnaNoNihongo Book::2 Lesson::29 Lesson::30
+Basique	重	え、おも.い、おも.り、おも.なう、かさ.ねる、かさ.なる、おも<br>ジュウ、チョウ<hr>heavy, important, esteem, respect, heap up, pile up, nest of boxes, -fold	Source::MinnaNoNihongo Book::2 Lesson::29 Lesson::30
+Basique	池	いけ<br>チ<hr>pond, cistern, pool, reservoir	Source::MinnaNoNihongo Book::2 Lesson::29 Lesson::30
+Basique	形	かた、-がた、かたち、なり<br>ケイ、ギョウ<hr>shape, form, style	Source::MinnaNoNihongo Book::2 Lesson::29 Lesson::30
+Basique	横	よこ<br>オウ<hr>sideways, side, horizontal, width, woof, unreasonable, perverse	Source::MinnaNoNihongo Book::2 Lesson::29 Lesson::30
+Basique	橋	はし<br>キョウ<hr>bridge	Source::MinnaNoNihongo Book::2 Lesson::29 Lesson::30
+Basique	決	き.める、-ぎ.め、き.まる、さ.く<br>ケツ<hr>decide, fix, agree upon, appoint	Source::MinnaNoNihongo Book::2 Lesson::29 Lesson::30
+Basique	非	あら.ず<br>ヒ<hr>un-, mistake, negative, injustice, non-	Source::MinnaNoNihongo Book::2 Lesson::29 Lesson::30
+Basique	常	つね、とこ-<br>ジョウ<hr>usual, ordinary, normal, common, regular, continually, always, long-lasting	Source::MinnaNoNihongo Book::2 Lesson::29 Lesson::30
+Basique	忘	わす.れる<br>ボウ<hr>forget	Source::MinnaNoNihongo Book::2 Lesson::29 Lesson::30
+Basique	置	お.く、-お.き<br>チ<hr>placement, put, set, deposit, leave behind, keep, employ, pawn	Source::MinnaNoNihongo Book::2 Lesson::29 Lesson::30
+Basique	授	さず.ける、さず.かる<br>ジュ<hr>impart, instruct, grant, confer	Source::MinnaNoNihongo Book::2 Lesson::29 Lesson::30
+Basique	技	わざ<br>ギ<hr>skill, art, craft, ability, feat, performance, vocation, arts	Source::MinnaNoNihongo Book::2 Lesson::29 Lesson::30
+Basique	術	すべ<br>ジュツ<hr>art, technique, skill, means, trick, resources, magic	Source::MinnaNoNihongo Book::2 Lesson::29 Lesson::30
+Basique	資	シ<hr>assets, resources, capital, funds, data, be conducive to, contribute to	Source::MinnaNoNihongo Book::2 Lesson::29 Lesson::30
+Basique	類	たぐ.い<br>ルイ<hr>sort, kind, variety, class, genus	Source::MinnaNoNihongo Book::2 Lesson::29 Lesson::30
+Basique	復	また<br>フク<hr>restore, return to, revert, resume	Source::MinnaNoNihongo Book::2 Lesson::29 Lesson::30
+Basique	植	う.える、う.わる<br>ショク<hr>plant	Source::MinnaNoNihongo Book::2 Lesson::29 Lesson::30
+Basique	机	つくえ<br>キ<hr>desk, table	Source::MinnaNoNihongo Book::2 Lesson::29 Lesson::30
+Basique	東	ひがし<br>トウ<hr>east	Source::MinnaNoNihongo Book::2 Lesson::31 Lesson::32
+Basique	西	にし<br>セイ、サイ、ス<hr>west, Spain	Source::MinnaNoNihongo Book::2 Lesson::31 Lesson::32
+Basique	南	みなみ<br>ナン、ナ<hr>south	Source::MinnaNoNihongo Book::2 Lesson::31 Lesson::32
+Basique	北	きた<br>ホク<hr>north	Source::MinnaNoNihongo Book::2 Lesson::31 Lesson::32
+Basique	市	いち<br>シ<hr>market, city, town	Source::MinnaNoNihongo Book::2 Lesson::31 Lesson::32
+Basique	風	かぜ、かざ-<br>フウ、フ<hr>wind, air, style, manner	Source::MinnaNoNihongo Book::2 Lesson::31 Lesson::32
+Basique	夕	ゆう<br>セキ<hr>evening	Source::MinnaNoNihongo Book::2 Lesson::31 Lesson::32
+Basique	空	そら、あ.く、あ.き、あ.ける、から、す.く、す.かす、むな.しい<br>クウ<hr>empty, sky, void, vacant, vacuum	Source::MinnaNoNihongo Book::2 Lesson::31 Lesson::32
+Basique	区	ク、オウ、コウ<hr>ward, district	Source::MinnaNoNihongo Book::2 Lesson::31 Lesson::32
+Basique	晴	は.れる、は.れ、は.れ-、-ば.れ、は.らす<br>セイ<hr>clear up	Source::MinnaNoNihongo Book::2 Lesson::31 Lesson::32
+Basique	星	ほし、-ぼし<br>セイ、ショウ<hr>star, spot, dot, mark	Source::MinnaNoNihongo Book::2 Lesson::31 Lesson::32
+Basique	熱	あつ.い<br>ネツ<hr>heat, temperature, fever, mania, passion	Source::MinnaNoNihongo Book::2 Lesson::31 Lesson::32
+Basique	約	つづ.まる、つづ.める、つづま.やか<br>ヤク<hr>promise, approximately, shrink	Source::MinnaNoNihongo Book::2 Lesson::31 Lesson::32
+Basique	束	たば、たば.ねる、つか、つか.ねる<br>ソク<hr>bundle, sheaf, ream, tie in bundles, govern, manage, control	Source::MinnaNoNihongo Book::2 Lesson::31 Lesson::32
+Basique	辞	や.める、いな.む<br>ジ<hr>resign, word, term, expression	Source::MinnaNoNihongo Book::2 Lesson::31 Lesson::32
+Basique	練	ね.る、ね.り<br>レン<hr>practice, gloss, train, drill, polish, refine	Source::MinnaNoNihongo Book::2 Lesson::31 Lesson::32
+Basique	返	かえ.す、-かえ.す、かえ.る、-かえ.る<br>ヘン<hr>return, answer, fade, repay	Source::MinnaNoNihongo Book::2 Lesson::31 Lesson::32
+Basique	最	もっと.も、つま<br>サイ、シュ<hr>utmost, most, extreme	Source::MinnaNoNihongo Book::2 Lesson::31 Lesson::32
+Basique	続	つづ.く、つづ.ける、つぐ.ない<br>ゾク、ショク、コウ、キョウ<hr>continue, series, sequel	Source::MinnaNoNihongo Book::2 Lesson::31 Lesson::32
+Basique	角	かど、つの<br>カク<hr>angle, corner, square, horn, antlers	Source::MinnaNoNihongo Book::2 Lesson::31 Lesson::32
+Basique	込	-こ.む、こ.む、こ.み、-こ.み、こ.める<hr>crowded, mixture, in bulk, included, (kokuji)	Source::MinnaNoNihongo Book::2 Lesson::31 Lesson::32
+Basique	申	もう.す、もう.し-、さる<br>シン<hr>have the honor to, sign of the monkey, 3-5PM, ninth sign of Chinese zodiac	Source::MinnaNoNihongo Book::2 Lesson::31 Lesson::32
+Basique	格	カク、コウ、キャク、ゴウ<hr>status, rank, capacity, character, case (law, grammar)	Source::MinnaNoNihongo Book::2 Lesson::31 Lesson::32
+Basique	予	あらかじ.め<br>ヨ、シャ<hr>beforehand, previous, myself, I	Source::MinnaNoNihongo Book::2 Lesson::31 Lesson::32
+Basique	薬	くすり<br>ヤク<hr>medicine, chemical, enamel, gunpowder, benefit	Source::MinnaNoNihongo Book::2 Lesson::33 Lesson::34
+Basique	服	フク<hr>clothing, admit, obey, discharge	Source::MinnaNoNihongo Book::2 Lesson::33 Lesson::34
+Basique	質	たち、ただ.す、もと、わりふ<br>シツ、シチ、チ<hr>substance, quality, matter, temperament	Source::MinnaNoNihongo Book::2 Lesson::33 Lesson::34
+Basique	光	ひか.る、ひかり<br>コウ<hr>ray, light	Source::MinnaNoNihongo Book::2 Lesson::33 Lesson::34
+Basique	閉	と.じる、と.ざす、し.める、し.まる、た.てる<br>ヘイ<hr>closed, shut	Source::MinnaNoNihongo Book::2 Lesson::33 Lesson::34
+Basique	番	つが.い<br>バン<hr>turn, number in a series	Source::MinnaNoNihongo Book::2 Lesson::33 Lesson::34
+Basique	号	さけ.ぶ、よびな<br>ゴウ<hr>nickname, number, item, title, pseudonym, name, call	Source::MinnaNoNihongo Book::2 Lesson::33 Lesson::34
+Basique	交	まじ.わる、まじ.える、ま.じる、まじ.る、ま.ざる、ま.ぜる、-か.う、か.わす、かわ.す、こもごも<br>コウ<hr>mingle, mixing, association, coming & going	Source::MinnaNoNihongo Book::2 Lesson::33 Lesson::34
+Basique	危	あぶ.ない、あや.うい、あや.ぶむ<br>キ<hr>dangerous, fear, uneasy	Source::MinnaNoNihongo Book::2 Lesson::33 Lesson::34
+Basique	席	むしろ<br>セキ<hr>seat, mat, occasion, place	Source::MinnaNoNihongo Book::2 Lesson::33 Lesson::34
+Basique	戻	もど.す、もど.る<br>レイ<hr>re-, return, revert, resume, restore, go backwards	Source::MinnaNoNihongo Book::2 Lesson::33 Lesson::34
+Basique	払	はら.う、-はら.い、-ばら.い<br>フツ、ヒツ、ホツ<hr>pay, clear out, prune, banish, dispose of	Source::MinnaNoNihongo Book::2 Lesson::33 Lesson::34
+Basique	無	な.い<br>ム、ブ<hr>nothingness, none, ain't, nothing, nil, not	Source::MinnaNoNihongo Book::2 Lesson::33 Lesson::34
+Basique	失	うしな.う、う.せる<br>シツ<hr>lose, error, fault, disadvantage, loss	Source::MinnaNoNihongo Book::2 Lesson::33 Lesson::34
+Basique	礼	レイ、ライ<hr>salute, bow, ceremony, thanks, remuneration	Source::MinnaNoNihongo Book::2 Lesson::33 Lesson::34
+Basique	黄	き、こ-<br>コウ、オウ<hr>yellow	Source::MinnaNoNihongo Book::2 Lesson::33 Lesson::34
+Basique	苦	くる.しい、-ぐる.しい、くる.しむ、くる.しめる、にが.い、にが.る<br>ク<hr>suffering, trial, worry, hardship, feel bitter, scowl	Source::MinnaNoNihongo Book::2 Lesson::33 Lesson::34
+Basique	末	すえ、うら、うれ<br>マツ、バツ<hr>end, close, tip, powder, posterity	Source::MinnaNoNihongo Book::2 Lesson::33 Lesson::34
+Basique	逃	に.げる、に.がす、のが.す、のが.れる<br>トウ<hr>escape, flee, shirk, evade, set free	Source::MinnaNoNihongo Book::2 Lesson::33 Lesson::34
+Basique	規	キ<hr>standard, measure	Source::MinnaNoNihongo Book::2 Lesson::33 Lesson::34
+Basique	則	のっと.る、のり、すなわち<br>ソク<hr>rule, law, follow, based on, model after	Source::MinnaNoNihongo Book::2 Lesson::33 Lesson::34
+Basique	守	まも.る、まも.り、もり、-もり、かみ<br>シュ、ス<hr>guard, protect, defend, obey	Source::MinnaNoNihongo Book::2 Lesson::33 Lesson::34
+Basique	歯	よわい、は、よわ.い、よわい.する<br>シ<hr>tooth, cog	Source::MinnaNoNihongo Book::2 Lesson::33 Lesson::34
+Basique	並	な.み、なみ、なら.べる、なら.ぶ、なら.びに<br>ヘイ、ホウ<hr>row, and, besides, as well as, line up, rank with, rival, equal	Source::MinnaNoNihongo Book::2 Lesson::33 Lesson::34
+Basique	同	おな.じ<br>ドウ<hr>same, agree, equal	Source::MinnaNoNihongo Book::2 Lesson::35 Lesson::36
+Basique	治	おさ.める、おさ.まる、なお.る、なお.す<br>ジ、チ<hr>reign, be at peace, calm down, subdue, quell, govt, cure, heal, rule, conserve	Source::MinnaNoNihongo Book::2 Lesson::35 Lesson::36
+Basique	所	ところ、-ところ、どころ、とこ<br>ショ<hr>place, extent	Source::MinnaNoNihongo Book::2 Lesson::35 Lesson::36
+Basique	暑	あつ.い<br>ショ<hr>sultry, hot, summer heat	Source::MinnaNoNihongo Book::2 Lesson::35 Lesson::36
+Basique	寒	さむ.い<br>カン<hr>cold	Source::MinnaNoNihongo Book::2 Lesson::35 Lesson::36
+Basique	便	たよ.り<br>ベン、ビン<hr>convenience, facility, excrement, feces, letter, chance	Source::MinnaNoNihongo Book::2 Lesson::35 Lesson::36
+Basique	利	き.く<br>リ<hr>profit, advantage, benefit	Source::MinnaNoNihongo Book::2 Lesson::35 Lesson::36
+Basique	泳	およ.ぐ<br>エイ<hr>swim	Source::MinnaNoNihongo Book::2 Lesson::35 Lesson::36
+Basique	活	い.きる、い.かす、い.ける<br>カツ<hr>lively, resuscitation, being helped, living	Source::MinnaNoNihongo Book::2 Lesson::35 Lesson::36
+Basique	向	む.く、む.い、-む.き、む.ける、-む.け、む.かう、む.かい、む.こう、む.こう-、むこ、むか.い<br>コウ<hr>yonder, facing, beyond, confront, defy, tend toward, approach	Source::MinnaNoNihongo Book::2 Lesson::35 Lesson::36
+Basique	困	こま.る<br>コン<hr>quandary, become distressed, annoyed	Source::MinnaNoNihongo Book::2 Lesson::35 Lesson::36
+Basique	丸	まる、まる.める、まる.い<br>ガン<hr>round, full (month), perfection, -ship, pills, make round, roll up, curl up, seduce, explain away	Source::MinnaNoNihongo Book::2 Lesson::35 Lesson::36
+Basique	機	はた<br>キ<hr>loom, mechanism, machine, airplane, opportunity, potency, efficacy, occasion	Source::MinnaNoNihongo Book::2 Lesson::35 Lesson::36
+Basique	曲	ま.がる、ま.げる、くま<br>キョク<hr>bend, music, melody, composition, pleasure, injustice, fault, curve, crooked, perverse, lean	Source::MinnaNoNihongo Book::2 Lesson::35 Lesson::36
+Basique	皆	みな、みんな<br>カイ<hr>all, everything	Source::MinnaNoNihongo Book::2 Lesson::35 Lesson::36
+Basique	違	ちが.う、ちが.い、ちが.える、-ちが.える、たが.う、たが.える<br>イ<hr>difference, differ	Source::MinnaNoNihongo Book::2 Lesson::35 Lesson::36
+Basique	務	つと.める<br>ム<hr>task, duties	Source::MinnaNoNihongo Book::2 Lesson::35 Lesson::36
+Basique	客	キャク、カク<hr>guest, visitor, customer, client	Source::MinnaNoNihongo Book::2 Lesson::35 Lesson::36
+Basique	島	しま<br>トウ<hr>island	Source::MinnaNoNihongo Book::2 Lesson::35 Lesson::36
+Basique	信	シン<hr>faith, truth, fidelity, trust	Source::MinnaNoNihongo Book::2 Lesson::35 Lesson::36
+Basique	遅	おく.れる、おく.らす、おそ.い<br>チ<hr>slow, late, back, later	Source::MinnaNoNihongo Book::2 Lesson::35 Lesson::36
+Basique	許	ゆる.す、もと<br>キョ<hr>permit, approve	Source::MinnaNoNihongo Book::2 Lesson::35 Lesson::36
+Basique	可	-べ.き、-べ.し<br>カ、コク<hr>can, passable, approval	Source::MinnaNoNihongo Book::2 Lesson::35 Lesson::36
+Basique	禁	キン<hr>prohibition, ban, forbid	Source::MinnaNoNihongo Book::2 Lesson::35 Lesson::36
+Basique	発	た.つ、あば.く、おこ.る、つか.わす、はな.つ<br>ハツ、ホツ<hr>departure, discharge, publish, emit, start from, disclose, counter for gunshots	Source::MinnaNoNihongo Book::2 Lesson::37 Lesson::38
+Basique	工	コウ、ク、グ<hr>craft, construction, katakana e radical (no. 48)	Source::MinnaNoNihongo Book::2 Lesson::37 Lesson::38
+Basique	飯	めし<br>ハン<hr>meal, boiled rice	Source::MinnaNoNihongo Book::2 Lesson::37 Lesson::38
+Basique	台	うてな、われ、つかさ<br>ダイ、タイ<hr>pedestal, a stand, counter for machines and vehicles	Source::MinnaNoNihongo Book::2 Lesson::37 Lesson::38
+Basique	題	ダイ<hr>topic, subject	Source::MinnaNoNihongo Book::2 Lesson::37 Lesson::38
+Basique	待	ま.つ、-ま.ち<br>タイ<hr>wait, depend on	Source::MinnaNoNihongo Book::2 Lesson::37 Lesson::38
+Basique	米	こめ、よね<br>ベイ、マイ、メエトル<hr>rice, USA, metre	Source::MinnaNoNihongo Book::2 Lesson::37 Lesson::38
+Basique	村	むら<br>ソン<hr>village, town	Source::MinnaNoNihongo Book::2 Lesson::37 Lesson::38
+Basique	注	そそ.ぐ、さ.す、つ.ぐ<br>チュウ<hr>pour, irrigate, shed (tears), flow into, concentrate on, notes, comment, annotate	Source::MinnaNoNihongo Book::2 Lesson::37 Lesson::38
+Basique	港	みなと<br>コウ<hr>harbor	Source::MinnaNoNihongo Book::2 Lesson::37 Lesson::38
+Basique	宿	やど、やど.る、やど.す<br>シュク<hr>inn, lodging, relay station, dwell, lodge, be pregnant, home, dwelling	Source::MinnaNoNihongo Book::2 Lesson::37 Lesson::38
+Basique	捨	す.てる<br>シャ<hr>discard, throw away, abandon, resign, reject, sacrifice	Source::MinnaNoNihongo Book::2 Lesson::37 Lesson::38
+Basique	輸	ユ、シュ<hr>transport, send, be inferior	Source::MinnaNoNihongo Book::2 Lesson::37 Lesson::38
+Basique	招	まね.く<br>ショウ<hr>beckon, invite, summon, engage	Source::MinnaNoNihongo Book::2 Lesson::37 Lesson::38
+Basique	呼	よ.ぶ<br>コ<hr>call, call out to, invite	Source::MinnaNoNihongo Book::2 Lesson::37 Lesson::38
+Basique	原	はら<br>ゲン<hr>meadow, original, primitive, field, plain, prairie, tundra, wilderness	Source::MinnaNoNihongo Book::2 Lesson::37 Lesson::38
+Basique	慣	な.れる、な.らす<br>カン<hr>accustomed, get used to, become experienced	Source::MinnaNoNihongo Book::2 Lesson::37 Lesson::38
+Basique	頼	たの.む、たの.もしい、たよ.る<br>ライ<hr>trust, request	Source::MinnaNoNihongo Book::2 Lesson::37 Lesson::38
+Basique	成	な.る、な.す、-な.す<br>セイ、ジョウ<hr>turn into, become, get, grow, elapse, reach	Source::MinnaNoNihongo Book::2 Lesson::37 Lesson::38
+Basique	法	のり<br>ホウ、ハッ、ホッ、フラン<hr>method, law, rule, principle, model, system	Source::MinnaNoNihongo Book::2 Lesson::37 Lesson::38
+Basique	退	しりぞ.く、しりぞ.ける、ひ.く、の.く、の.ける、ど.く<br>タイ<hr>retreat, withdraw, retire, resign, repel, expel, reject	Source::MinnaNoNihongo Book::2 Lesson::37 Lesson::38
+Basique	参	まい.る、まい-、まじわる、みつ<br>サン、シン<hr>nonplussed, three (in documents), going, coming, visiting, visit, be defeated, die, be madly in love, participate, take part in	Source::MinnaNoNihongo Book::2 Lesson::37 Lesson::38
+Basique	加	くわ.える、くわ.わる<br>カ<hr>add, addition, increase, join, include, Canada	Source::MinnaNoNihongo Book::2 Lesson::37 Lesson::38
+Basique	岸	きし<br>ガン<hr>beach	Source::MinnaNoNihongo Book::2 Lesson::37 Lesson::38
+Basique	代	か.わる、かわ.る、かわ.り、か.わり、-がわ.り、-が.わり、か.える、よ、しろ<br>ダイ、タイ<hr>substitute, change, convert, replace, period, age, counter for decades of ages, eras, etc., generation, charge, rate, fee	Source::MinnaNoNihongo Book::2 Lesson::39 Lesson::40
+Basique	死	し.ぬ、し.に-<br>シ<hr>death, die	Source::MinnaNoNihongo Book::2 Lesson::39 Lesson::40
+Basique	首	くび<br>シュ<hr>neck, counter for songs and poems	Source::MinnaNoNihongo Book::2 Lesson::39 Lesson::40
+Basique	結	むす.ぶ、ゆ.う、ゆ.わえる<br>ケツ、ケチ<hr>tie, bind, contract, join, organize, do up hair, fasten	Source::MinnaNoNihongo Book::2 Lesson::39 Lesson::40
+Basique	婚	コン<hr>marriage	Source::MinnaNoNihongo Book::2 Lesson::39 Lesson::40
+Basique	式	シキ<hr>style, ceremony, rite, function, method, system, form, expression	Source::MinnaNoNihongo Book::2 Lesson::39 Lesson::40
+Basique	全	まった.く、すべ.て<br>ゼン<hr>whole, entire, all, complete, fulfill	Source::MinnaNoNihongo Book::2 Lesson::39 Lesson::40
+Basique	次	つ.ぐ、つぎ<br>ジ、シ<hr>next, order, sequence	Source::MinnaNoNihongo Book::2 Lesson::39 Lesson::40
+Basique	以	もっ.て<br>イ<hr>by means of, because, in view of, compared with	Source::MinnaNoNihongo Book::2 Lesson::39 Lesson::40
+Basique	必	かなら.ず<br>ヒツ<hr>invariably, certain, inevitable	Source::MinnaNoNihongo Book::2 Lesson::39 Lesson::40
+Basique	要	い.る、かなめ<br>ヨウ<hr>need, main point, essence, pivot, key to	Source::MinnaNoNihongo Book::2 Lesson::39 Lesson::40
+Basique	絶	た.える、た.やす、た.つ<br>ゼツ<hr>discontinue, sever, cut off, abstain, interrupt, suppress, be beyond, without match, peerless, unparalleled	Source::MinnaNoNihongo Book::2 Lesson::39 Lesson::40
+Basique	対	あいて、こた.える、そろ.い、つれあ.い、なら.ぶ、むか.う<br>タイ、ツイ<hr>vis-a-vis, opposite, even, equal, versus, anti-, compare	Source::MinnaNoNihongo Book::2 Lesson::39 Lesson::40
+Basique	然	しか、しか.り、しか.し、さ<br>ゼン、ネン<hr>sort of thing, so, if so, in that case, well	Source::MinnaNoNihongo Book::2 Lesson::39 Lesson::40
+Basique	難	かた.い、-がた.い、むずか.しい、むづか.しい、むつか.しい、-にく.い<br>ナン<hr>difficult, impossible, trouble, accident, defect	Source::MinnaNoNihongo Book::2 Lesson::39 Lesson::40
+Basique	残	のこ.る、のこ.す、そこな.う、のこ.り<br>ザン、サン<hr>remainder, leftover, balance	Source::MinnaNoNihongo Book::2 Lesson::39 Lesson::40
+Basique	念	ネン<hr>wish, sense, idea, thought, feeling, desire, attention	Source::MinnaNoNihongo Book::2 Lesson::39 Lesson::40
+Basique	複	フク<hr>duplicate, double, compound, multiple	Source::MinnaNoNihongo Book::2 Lesson::39 Lesson::40
+Basique	雑	まじ.える、まじ.る<br>ザツ、ゾウ<hr>miscellaneous	Source::MinnaNoNihongo Book::2 Lesson::39 Lesson::40
+Basique	汚	けが.す、けが.れる、けが.らわしい、よご.す、よご.れる、きたな.い<br>オ<hr>dirty, pollute, disgrace, rape, defile	Source::MinnaNoNihongo Book::2 Lesson::39 Lesson::40
+Basique	表	おもて、-おもて、あらわ.す、あらわ.れる、あら.わす<br>ヒョウ<hr>surface, table, chart, diagram	Source::MinnaNoNihongo Book::2 Lesson::39 Lesson::40
+Basique	倒	たお.れる、-だお.れ、たお.す、さかさま、さかさ、さかしま<br>トウ<hr>overthrow, fall, collapse, drop, break down	Source::MinnaNoNihongo Book::2 Lesson::39 Lesson::40
+Basique	故	ゆえ、ふる.い、もと<br>コ<hr>happenstance, especially, intentionally, reason, cause, circumstances, the late, therefore, consequently	Source::MinnaNoNihongo Book::2 Lesson::39 Lesson::40
+Basique	確	たし.か、たし.かめる<br>カク、コウ<hr>assurance, firm, tight, hard, solid, confirm, clear, evident	Source::MinnaNoNihongo Book::2 Lesson::39 Lesson::40
+Basique	説	と.く<br>セツ、ゼイ<hr>opinion, theory, explanation, rumor	Source::MinnaNoNihongo Book::2 Lesson::41 Lesson::42
+Basique	進	すす.む、すす.める<br>シン<hr>advance, proceed, progress, promote	Source::MinnaNoNihongo Book::2 Lesson::41 Lesson::42
+Basique	産	う.む、う.まれる、うぶ-、む.す<br>サン<hr>products, bear, give birth, yield, childbirth, native, property	Source::MinnaNoNihongo Book::2 Lesson::41 Lesson::42
+Basique	園	その<br>エン<hr>park, garden, yard, farm	Source::MinnaNoNihongo Book::2 Lesson::41 Lesson::42
+Basique	公	おおやけ<br>コウ、ク<hr>public, prince, official, governmental	Source::MinnaNoNihongo Book::2 Lesson::41 Lesson::42
+Basique	案	つくえ<br>アン<hr>plan, suggestion, draft, ponder, fear, proposition, idea, expectation, worry, table, bench	Source::MinnaNoNihongo Book::2 Lesson::41 Lesson::42
+Basique	内	うち<br>ナイ、ダイ<hr>inside, within, between, among, house, home	Source::MinnaNoNihongo Book::2 Lesson::41 Lesson::42
+Basique	石	いし<br>セキ、シャク、コク<hr>stone	Source::MinnaNoNihongo Book::2 Lesson::41 Lesson::42
+Basique	油	あぶら<br>ユ、ユウ<hr>oil, fat	Source::MinnaNoNihongo Book::2 Lesson::41 Lesson::42
+Basique	化	ば.ける、ば.かす、ふ.ける、け.する<br>カ、ケ<hr>change, take the form of, influence, enchant, delude, -ization	Source::MinnaNoNihongo Book::2 Lesson::41 Lesson::42
+Basique	和	やわ.らぐ、やわ.らげる、なご.む、なご.やか、あ.える<br>ワ、オ、カ<hr>harmony, Japanese style, peace, soften, Japan	Source::MinnaNoNihongo Book::2 Lesson::41 Lesson::42
+Basique	健	すこ.やか<br>ケン<hr>healthy, health, strength, persistence	Source::MinnaNoNihongo Book::2 Lesson::41 Lesson::42
+Basique	康	コウ<hr>ease, peace	Source::MinnaNoNihongo Book::2 Lesson::41 Lesson::42
+Basique	暖	あたた.か、あたた.かい、あたた.まる、あたた.める<br>ダン、ノン<hr>warmth	Source::MinnaNoNihongo Book::2 Lesson::41 Lesson::42
+Basique	情	なさ.け<br>ジョウ、セイ<hr>feelings, emotion, passion, sympathy, circumstances, facts	Source::MinnaNoNihongo Book::2 Lesson::41 Lesson::42
+Basique	報	むく.いる<br>ホウ<hr>report, news, reward, retribution	Source::MinnaNoNihongo Book::2 Lesson::41 Lesson::42
+Basique	的	まと<br>テキ<hr>bull's eye, mark, target, object, adjective ending	Source::MinnaNoNihongo Book::2 Lesson::41 Lesson::42
+Basique	紹	ショウ<hr>introduce, inherit, help	Source::MinnaNoNihongo Book::2 Lesson::41 Lesson::42
+Basique	介	カイ<hr>jammed in, shellfish, mediate, concern oneself with	Source::MinnaNoNihongo Book::2 Lesson::41 Lesson::42
+Basique	経	へ.る、た.つ、たていと、はか.る、のり<br>ケイ、キョウ、キン<hr>sutra, longitude, pass thru, expire, warp	Source::MinnaNoNihongo Book::2 Lesson::41 Lesson::42
+Basique	済	す.む、-ず.み、-ずみ、す.まない、す.ます、-す.ます、すく.う、な.す、わたし、わた.る<br>サイ、セイ<hr>settle (debt, etc.), relieve (burden), finish, come to an end, excusable, need not	Source::MinnaNoNihongo Book::2 Lesson::41 Lesson::42
+Basique	律	リツ、リチ、レツ<hr>rhythm, law, regulation, gauge, control	Source::MinnaNoNihongo Book::2 Lesson::41 Lesson::42
+Basique	相	あい-<br>ソウ、ショウ<hr>inter-, mutual, together, each other, minister of state, councillor, aspect, phase, physiognomy	Source::MinnaNoNihongo Book::2 Lesson::41 Lesson::42
+Basique	談	ダン<hr>discuss, talk	Source::MinnaNoNihongo Book::2 Lesson::41 Lesson::42
+Basique	回	まわ.る、-まわ.る、-まわ.り、まわ.す、-まわ.す、まわ.し-、-まわ.し、もとお.る、か.える<br>カイ、エ<hr>-times, round, game, revolve, counter for occurrences	Source::MinnaNoNihongo Book::2 Lesson::43 Lesson::44
+Basique	起	お.きる、お.こる、お.こす、おこ.す、た.つ<br>キ<hr>rouse, wake up, get up	Source::MinnaNoNihongo Book::2 Lesson::43 Lesson::44
+Basique	頭	あたま、かしら、-がしら、かぶり<br>トウ、ズ、ト<hr>head, counter for large animals	Source::MinnaNoNihongo Book::2 Lesson::43 Lesson::44
+Basique	短	みじか.い<br>タン<hr>short, brevity, fault, defect, weak point	Source::MinnaNoNihongo Book::2 Lesson::43 Lesson::44
+Basique	低	ひく.い、ひく.める、ひく.まる<br>テイ<hr>lower, short, humble	Source::MinnaNoNihongo Book::2 Lesson::43 Lesson::44
+Basique	軽	かる.い、かろ.やか、かろ.んじる<br>ケイ、キョウ、キン<hr>lightly, trifling, unimportant	Source::MinnaNoNihongo Book::2 Lesson::43 Lesson::44
+Basique	洗	あら.う<br>セン<hr>wash, inquire into, probe	Source::MinnaNoNihongo Book::2 Lesson::43 Lesson::44
+Basique	洋	ヨウ<hr>ocean, sea, foreign, Western style	Source::MinnaNoNihongo Book::2 Lesson::43 Lesson::44
+Basique	別	わか.れる、わ.ける<br>ベツ<hr>separate, branch off, diverge, fork, another, extra, specially	Source::MinnaNoNihongo Book::2 Lesson::43 Lesson::44
+Basique	幸	さいわ.い、さち、しあわ.せ<br>コウ<hr>happiness, blessing, fortune	Source::MinnaNoNihongo Book::2 Lesson::43 Lesson::44
+Basique	笑	わら.う、え.む<br>ショウ<hr>laugh	Source::MinnaNoNihongo Book::2 Lesson::43 Lesson::44
+Basique	泣	な.く<br>キュウ<hr>cry, weep, moan	Source::MinnaNoNihongo Book::2 Lesson::43 Lesson::44
+Basique	静	しず-、しず.か、しず.まる、しず.める<br>セイ、ジョウ<hr>quiet	Source::MinnaNoNihongo Book::2 Lesson::43 Lesson::44
+Basique	変	か.わる、か.わり、か.える<br>ヘン<hr>unusual, change, strange	Source::MinnaNoNihongo Book::2 Lesson::43 Lesson::44
+Basique	増	ま.す、ま.し、ふ.える、ふ.やす<br>ゾウ<hr>increase, add, augment, gain, promote	Source::MinnaNoNihongo Book::2 Lesson::43 Lesson::44
+Basique	減	へ.る、へ.らす<br>ゲン<hr>dwindle, decrease, reduce, decline, curtail, get hungry	Source::MinnaNoNihongo Book::2 Lesson::43 Lesson::44
+Basique	倍	バイ<hr>double, twice, times, fold	Source::MinnaNoNihongo Book::2 Lesson::43 Lesson::44
+Basique	祖	ソ<hr>ancestor, pioneer, founder	Source::MinnaNoNihongo Book::2 Lesson::43 Lesson::44
+Basique	薄	うす.い、うす-、-うす、うす.める、うす.まる、うす.らぐ、うす.ら-、うす.れる、すすき<br>ハク<hr>dilute, thin, weak (tea), pampas grass	Source::MinnaNoNihongo Book::2 Lesson::43 Lesson::44
+Basique	厚	あつ.い、あか<br>コウ<hr>thick, heavy, rich, kind, cordial, brazen, shameless	Source::MinnaNoNihongo Book::2 Lesson::43 Lesson::44
+Basique	政	まつりごと、まん<br>セイ、ショウ<hr>politics, government	Source::MinnaNoNihongo Book::2 Lesson::43 Lesson::44
+Basique	美	うつく.しい<br>ビ、ミ<hr>beauty, beautiful	Source::MinnaNoNihongo Book::2 Lesson::43 Lesson::44
+Basique	連	つら.なる、つら.ねる、つ.れる、-づ.れ<br>レン<hr>take along, lead, join, connect, party, gang, clique	Source::MinnaNoNihongo Book::2 Lesson::43 Lesson::44
+Basique	絡	から.む、から.まる<br>ラク<hr>entwine, coil around, get caught in	Source::MinnaNoNihongo Book::2 Lesson::43 Lesson::44
+Basique	卒	そっ.する、お.える、お.わる、ついに、にわか<br>ソツ、シュツ<hr>graduate, soldier, private, die	Source::MinnaNoNihongo Book::2 Lesson::45 Lesson::46
+Basique	引	ひ.く、ひ.ける<br>イン<hr>pull, tug, jerk, admit, install, quote, refer to	Source::MinnaNoNihongo Book::2 Lesson::45 Lesson::46
+Basique	越	こ.す、-こ.す、-ご.し、こ.える、-ご.え<br>エツ、オツ<hr>surpass, cross over, move to, exceed, Vietnam	Source::MinnaNoNihongo Book::2 Lesson::45 Lesson::46
+Basique	太	ふと.い、ふと.る<br>タイ、タ<hr>plump, thick, big around	Source::MinnaNoNihongo Book::2 Lesson::45 Lesson::46
+Basique	細	ほそ.い、ほそ.る、こま.か、こま.かい<br>サイ<hr>dainty, get thin, taper, slender, narrow, detailed, precise	Source::MinnaNoNihongo Book::2 Lesson::45 Lesson::46
+Basique	働	はたら.く<br>ドウ<hr>work, (kokuji)	Source::MinnaNoNihongo Book::2 Lesson::45 Lesson::46
+Basique	押	お.す、お.し-、お.っ-、お.さえる、おさ.える<br>オウ<hr>push, stop, check, subdue, attach, seize, weight, shove, press, seal, do in spite of	Source::MinnaNoNihongo Book::2 Lesson::45 Lesson::46
+Basique	好	この.む、す.く、よ.い、い.い<br>コウ<hr>fond, pleasing, like something	Source::MinnaNoNihongo Book::2 Lesson::45 Lesson::46
+Basique	冷	つめ.たい、ひ.える、ひ.や、ひ.ややか、ひ.やす、ひ.やかす、さ.める、さ.ます<br>レイ<hr>cool, cold (beer, person), chill	Source::MinnaNoNihongo Book::2 Lesson::45 Lesson::46
+Basique	寝	ね.る、ね.かす、い.ぬ、みたまや、や.める<br>シン<hr>lie down, sleep, rest, bed, remain unsold	Source::MinnaNoNihongo Book::2 Lesson::45 Lesson::46
+Basique	受	う.ける、-う.け、う.かる<br>ジュ<hr>accept, undergo, answer (phone), take, get, catch, receive	Source::MinnaNoNihongo Book::2 Lesson::45 Lesson::46
+Basique	付	つ.ける、-つ.ける、-づ.ける、つ.け、つ.け-、-つ.け、-づ.け、-づけ、つ.く、-づ.く、つ.き、-つ.き、-つき、-づ.き、-づき<br>フ<hr>adhere, attach, refer to, append	Source::MinnaNoNihongo Book::2 Lesson::45 Lesson::46
+Basique	飛	と.ぶ、と.ばす、-と.ばす<br>ヒ<hr>fly, skip (pages), scatter	Source::MinnaNoNihongo Book::2 Lesson::45 Lesson::46
+Basique	船	ふね、ふな-<br>セン<hr>ship, boat	Source::MinnaNoNihongo Book::2 Lesson::45 Lesson::46
+Basique	階	きざはし<br>カイ<hr>storey, stair, counter for storeys of a building	Source::MinnaNoNihongo Book::2 Lesson::45 Lesson::46
+Basique	段	ダン、タン<hr>grade, steps, stairs	Source::MinnaNoNihongo Book::2 Lesson::45 Lesson::46
+Basique	値	ね、あたい<br>チ<hr>price, cost, value	Source::MinnaNoNihongo Book::2 Lesson::45 Lesson::46
+Basique	役	ヤク、エキ<hr>duty, war, campaign, drafted labor, office, service, role	Source::MinnaNoNihongo Book::2 Lesson::45 Lesson::46
+Basique	初	はじ.め、はじ.めて、はつ、はつ-、うい-、-そ.める、-ぞ.め<br>ショ<hr>first time, beginning	Source::MinnaNoNihongo Book::2 Lesson::45 Lesson::46
+Basique	優	やさ.しい、すぐ.れる、まさ.る<br>ユウ、ウ<hr>tenderness, excel, surpass, actor, superiority, gentleness	Source::MinnaNoNihongo Book::2 Lesson::45 Lesson::46
+Basique	因	よ.る、ちな.む<br>イン<hr>cause, factor, be associated with, depend on, be limited to	Source::MinnaNoNihongo Book::2 Lesson::45 Lesson::46
+Basique	論	あげつら.う<br>ロン<hr>argument, discourse	Source::MinnaNoNihongo Book::2 Lesson::45 Lesson::46
+Basique	途	みち<br>ト<hr>route, way, road	Source::MinnaNoNihongo Book::2 Lesson::45 Lesson::46
+Basique	係	かか.る、かかり、-がかり、かか.わる<br>ケイ<hr>person in charge, connection, duty, concern oneself	Source::MinnaNoNihongo Book::2 Lesson::45 Lesson::46
+Basique	声	こえ、こわ-<br>セイ、ショウ<hr>voice	Source::MinnaNoNihongo Book::2 Lesson::47 Lesson::48
+Basique	暗	くら.い、くら.む、くれ.る<br>アン<hr>darkness, disappear, shade, informal, grow dark, be blinded	Source::MinnaNoNihongo Book::2 Lesson::47 Lesson::48
+Basique	弱	よわ.い、よわ.る、よわ.まる、よわ.める<br>ジャク<hr>weak, frail	Source::MinnaNoNihongo Book::2 Lesson::47 Lesson::48
+Basique	遠	とお.い<br>エン、オン<hr>distant, far	Source::MinnaNoNihongo Book::2 Lesson::47 Lesson::48
+Basique	野	の、の-<br>ヤ、ショ<hr>plains, field, rustic, civilian life	Source::MinnaNoNihongo Book::2 Lesson::47 Lesson::48
+Basique	反	そ.る、そ.らす、かえ.す、かえ.る、-かえ.る<br>ハン、ホン、タン、ホ<hr>anti-	Source::MinnaNoNihongo Book::2 Lesson::47 Lesson::48
+Basique	伝	つた.わる、つた.える、つた.う、つだ.う、-づた.い、つて<br>デン、テン<hr>transmit, go along, walk along, follow, report, communicate, legend, tradition	Source::MinnaNoNihongo Book::2 Lesson::47 Lesson::48
+Basique	若	わか.い、わか-、も.し、も.しくは、ごと.し<br>ジャク、ニャク、ニャ<hr>young, if, perhaps, possibly, low number, immature	Source::MinnaNoNihongo Book::2 Lesson::47 Lesson::48
+Basique	両	てる、ふたつ<br>リョウ<hr>both, old Japanese coin, counter for carriages (e.g., in a train), two	Source::MinnaNoNihongo Book::2 Lesson::47 Lesson::48
+Basique	遊	あそ.ぶ、あそ.ばす<br>ユウ、ユ<hr>play	Source::MinnaNoNihongo Book::2 Lesson::47 Lesson::48
+Basique	選	えら.ぶ、え.る、よ.る<br>セン<hr>elect, select, choose, prefer	Source::MinnaNoNihongo Book::2 Lesson::47 Lesson::48
+Basique	球	たま<br>キュウ<hr>ball, sphere	Source::MinnaNoNihongo Book::2 Lesson::47 Lesson::48
+Basique	育	そだ.つ、そだ.ち、そだ.てる、はぐく.む<br>イク<hr>bring up, grow up, raise, rear	Source::MinnaNoNihongo Book::2 Lesson::47 Lesson::48
+Basique	温	あたた.か、あたた.かい、あたた.まる、あたた.める、ぬく<br>オン<hr>warm	Source::MinnaNoNihongo Book::2 Lesson::47 Lesson::48
+Basique	燃	も.える、も.やす、も.す<br>ネン<hr>burn, blaze, glow	Source::MinnaNoNihongo Book::2 Lesson::47 Lesson::48
+Basique	吹	ふ.く<br>スイ<hr>blow, breathe, puff, emit, smoke	Source::MinnaNoNihongo Book::2 Lesson::47 Lesson::48
+Basique	落	お.ちる、お.ち、お.とす<br>ラク<hr>fall, drop, come down, village, hamlet	Source::MinnaNoNihongo Book::2 Lesson::47 Lesson::48
+Basique	届	とど.ける、-とど.け、とど.く<br>カイ<hr>deliver, reach, arrive, report, notify, forward	Source::MinnaNoNihongo Book::2 Lesson::47 Lesson::48
+Basique	賛	たす.ける、たた.える<br>サン<hr>approve, praise, title or inscription on picture, assist, agree with	Source::MinnaNoNihongo Book::2 Lesson::47 Lesson::48
+Basique	恋	こ.う、こい、こい.しい<br>レン<hr>romance, in love, yearn for, miss, darling	Source::MinnaNoNihongo Book::2 Lesson::47 Lesson::48
+Basique	庭	にわ<br>テイ<hr>courtyard, garden, yard	Source::MinnaNoNihongo Book::2 Lesson::47 Lesson::48
+Basique	妻	つま<br>サイ<hr>wife, spouse	Source::MinnaNoNihongo Book::2 Lesson::47 Lesson::48
+Basique	夫	おっと、それ<br>フ、フウ、ブ<hr>husband, man	Source::MinnaNoNihongo Book::2 Lesson::47 Lesson::48
+Basique	由	よし、よ.る<br>ユ、ユウ、ユイ<hr>wherefore, a reason	Source::MinnaNoNihongo Book::2 Lesson::47 Lesson::48
+Basique	京	みやこ<br>キョウ、ケイ、キン<hr>capital, 10**16	Source::MinnaNoNihongo Book::2 Lesson::49 Lesson::50
+Basique	私	わたくし、わたし<br>シ<hr>private, I, me	Source::MinnaNoNihongo Book::2 Lesson::49 Lesson::50
+Basique	乗	の.る、-の.り、の.せる<br>ジョウ、ショウ<hr>ride, power, multiplication, record, counter for vehicles, board, mount, join	Source::MinnaNoNihongo Book::2 Lesson::49 Lesson::50
+Basique	菜	な<br>サイ<hr>vegetable, side dish, greens	Source::MinnaNoNihongo Book::2 Lesson::49 Lesson::50
+Basique	吸	す.う<br>キュウ<hr>suck, imbibe, inhale, sip	Source::MinnaNoNihongo Book::2 Lesson::49 Lesson::50
+Basique	記	しる.す<br>キ<hr>scribe, account, narrative	Source::MinnaNoNihongo Book::2 Lesson::49 Lesson::50
+Basique	雪	ゆき<br>セツ<hr>snow	Source::MinnaNoNihongo Book::2 Lesson::49 Lesson::50
+Basique	絵	カイ、エ<hr>picture, drawing, painting, sketch	Source::MinnaNoNihongo Book::2 Lesson::49 Lesson::50
+Basique	消	き.える、け.す<br>ショウ<hr>extinguish, blow out, turn off, neutralize, cancel	Source::MinnaNoNihongo Book::2 Lesson::49 Lesson::50
+Basique	奥	おく、おく.まる、くま<br>オウ<hr>heart, interior	Source::MinnaNoNihongo Book::2 Lesson::49 Lesson::50
+Basique	渡	わた.る、-わた.る、わた.す<br>ト<hr>transit, ford, ferry, cross, import, deliver, diameter, migrate	Source::MinnaNoNihongo Book::2 Lesson::49 Lesson::50
+Basique	泊	と.まる、と.める<br>ハク<hr>overnight stay, put up at, ride at anchor	Source::MinnaNoNihongo Book::2 Lesson::49 Lesson::50
+Basique	酒	さけ、さか-<br>シュ<hr>sake, alcohol	Source::MinnaNoNihongo Book::2 Lesson::49 Lesson::50
+Basique	定	さだ.める、さだ.まる、さだ.か<br>テイ、ジョウ<hr>determine, fix, establish, decide	Source::MinnaNoNihongo Book::2 Lesson::49 Lesson::50
+Basique	例	たと.える<br>レイ<hr>example, custom, usage, precedent	Source::MinnaNoNihongo Book::2 Lesson::49 Lesson::50
+Basique	調	しら.べる、しら.べ、ととの.う、ととの.える<br>チョウ<hr>tune, tone, meter, key (music), writing style, prepare, exorcise, investigate, harmonize, mediate	Source::MinnaNoNihongo Book::2 Lesson::49 Lesson::50
+Basique	支	ささ.える、つか.える、か.う<br>シ<hr>branch, support, sustain, branch radical (no. 65)	Source::MinnaNoNihongo Book::2 Lesson::49 Lesson::50
+Basique	過	す.ぎる、す.ごす、あやま.ち、あやま.つ、よぎ.る、よ.ぎる<br>カ<hr>overdo, exceed, go beyond, error	Source::MinnaNoNihongo Book::2 Lesson::49 Lesson::50
+Basique	勤	つと.める、-づと.め、つと.まる、いそ.しむ<br>キン、ゴン<hr>diligence, become employed, serve	Source::MinnaNoNihongo Book::2 Lesson::49 Lesson::50
+Basique	宅	タク<hr>home, house, residence, our house, my husband	Source::MinnaNoNihongo Book::2 Lesson::49 Lesson::50
+Basique	製	セイ<hr>made in..., manufacture	Source::MinnaNoNihongo Book::2 Lesson::49 Lesson::50
+Basique	性	さが<br>セイ、ショウ<hr>sex, gender, nature	Source::MinnaNoNihongo Book::2 Lesson::49 Lesson::50
+Basique	様	さま、さん<br>ヨウ、ショウ<hr>Esq., way, manner, situation, polite suffix	Source::MinnaNoNihongo Book::2 Lesson::49 Lesson::50
+Basique	感	カン<hr>emotion, feeling, sensation	Source::MinnaNoNihongo Book::2 Lesson::49 Lesson::50
